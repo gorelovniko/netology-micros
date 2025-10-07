@@ -79,7 +79,7 @@
 External Traffic → Load Balancer → Ingress Controller → Istio Gateway → Kubernetes Services → Pods
                                                                         ↑
                                                                         Vault (Secrets)
-                                                                        Prometheus (Metrics)
+                                                                        Prometheus (Metrics)                                                                         
 ```
 
 ---
